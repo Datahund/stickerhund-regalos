@@ -320,5 +320,92 @@
     }
    ]
   }
+ ],
+ "colecciones": [
+  {
+   "id": "teckel-industrial",
+   "nombre": "Teckel Industrial",
+   "nombre_en": "Industrial Doxie",
+   "desde": "2026-12-26",
+   "hasta": "",
+   "animado": false,
+   "stickers": [
+    {
+     "archivo": "01.webp",
+     "emoji": "👋",
+     "sha256": "0eb4ea5c3e15f148a118e5909a29bd212d766734cb9ce14e75bd5eb477cf84d0"
+    },
+    {
+     "archivo": "02.webp",
+     "emoji": "🙇",
+     "sha256": "42db1d3c421bbba74d452fbbc19f361d1bbb34802c1bdd925c494b3c62aa6d81"
+    },
+    {
+     "archivo": "03.webp",
+     "emoji": "🔨",
+     "sha256": "57a4fcc8217570a3106e5813dea3bef73f9042b93e68365f53fcf8aae2029635"
+    },
+    {
+     "archivo": "04.webp",
+     "emoji": "🎹",
+     "sha256": "8af097a983168255d0096b49a03e906cbaa6df33c16c4626ac8b4e57d7eb4dca"
+    },
+    {
+     "archivo": "05.webp",
+     "emoji": "🏃",
+     "sha256": "34a3d60774126ac63830af425b428b77088a80dc8a0b07d531227135fe30ef72"
+    },
+    {
+     "archivo": "06.webp",
+     "emoji": "🍲",
+     "sha256": "9889f954e8da6f030d15d997655e7aedb7f87ad4a521af24730dda67371ccebc"
+    },
+    {
+     "archivo": "07.webp",
+     "emoji": "🚤",
+     "sha256": "bdcb855c1022a3d6e0d9419fe02fc6e45566c827458f8ba7796325afcc9bc027"
+    },
+    {
+     "archivo": "08.webp",
+     "emoji": "☕",
+     "sha256": "0d2f1c0a270db50379b6421d849ef39e96988c4f4f496c2c02d50f03b4893f2e"
+    },
+    {
+     "archivo": "09.webp",
+     "emoji": "🪽",
+     "sha256": "ce941f3739cb49e8245a65c1bd5e733727dc475a05b5d2bbb4f83d422adb8c5e"
+    },
+    {
+     "archivo": "10.webp",
+     "emoji": "🎂",
+     "sha256": "c4acbb151413cad0a1c580b0359e746d97693cd8d6538de1a4663bb2054ac454"
+    },
+    {
+     "archivo": "11.webp",
+     "emoji": "😍",
+     "sha256": "41e72868d275d17683472f4e2bfa5cdff8205177bbc9996faa7946fc9b2969f9"
+    },
+    {
+     "archivo": "12.webp",
+     "emoji": "😴",
+     "sha256": "e8357b574ee4a1c70634685970b489ea7940afda64169b0d814803005766279f"
+    },
+    {
+     "archivo": "13.webp",
+     "emoji": "😎",
+     "sha256": "5774028f07e8108a1c2a185032f074dd7d8424f5695fe01ee54a320c26d76e6a"
+    },
+    {
+     "archivo": "14.webp",
+     "emoji": "🙄",
+     "sha256": "f273e03ab889c7eb431227aa98cecf2ea9a56985f0ad76f430d78245b4a64cb3"
+    },
+    {
+     "archivo": "15.webp",
+     "emoji": "🔥",
+     "sha256": "acd304ab5c2c3d61318048f1c25197fcd915edbabf8b2531408230a953246e78"
+    }
+   ]
+  }
  ]
 }
