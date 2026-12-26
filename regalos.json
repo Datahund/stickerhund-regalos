@@ -1,0 +1,324 @@
+{
+ "packs": [
+  {
+   "id": "teckel-golondrino",
+   "nombre": "Teckel Golondrino",
+   "nombre_en": "Black & Tan Dachshund",
+   "desde": "2026-12-26",
+   "hasta": "",
+   "animado": false,
+   "stickers": [
+    {
+     "archivo": "01.webp",
+     "emoji": "👋",
+     "sha256": "50ae32bf19bbccef93c648b96f176fa7865fb6466464a2bf2de7b7843d9748ff"
+    },
+    {
+     "archivo": "02.webp",
+     "emoji": "❤️",
+     "sha256": "16c8f43c8b5a49e129ec0ce655970b0dffe494188be1e9151b8a17eea4dc90a9"
+    },
+    {
+     "archivo": "03.webp",
+     "emoji": "😂",
+     "sha256": "f4ed734fc6786e69f091d22f793fc8b5d528027d3614b4bcecada7bc0b686363"
+    },
+    {
+     "archivo": "04.webp",
+     "emoji": "😢",
+     "sha256": "6ee5bb5526671a6c4dbacd52e8246e5d167a49f6b5981a641d99e8d3bd08a06a"
+    },
+    {
+     "archivo": "05.webp",
+     "emoji": "😡",
+     "sha256": "11586e3e9f58fe566056c8f525bd1f5ad4174dedbf61a5e13c1850de454bb3b2"
+    },
+    {
+     "archivo": "06.webp",
+     "emoji": "😮",
+     "sha256": "0e0edc6c48006a59b5d5446760379b7760b51992fe4f49960c1aeb9ca37e3a1e"
+    },
+    {
+     "archivo": "07.webp",
+     "emoji": "😎",
+     "sha256": "1f59e7be0e25f7617c58e1584d33ceca7627e04876a2df8332ca6195b3fc8c08"
+    },
+    {
+     "archivo": "08.webp",
+     "emoji": "☕",
+     "sha256": "0fe13047331173c724a48c229caad1ddf00ba8e34c3768773046834d0f2a6f40"
+    },
+    {
+     "archivo": "09.webp",
+     "emoji": "🥱",
+     "sha256": "70534a1019978365e9d5cb39eafd6f46ba96ab6df1a0fb121469ce243327ec21"
+    },
+    {
+     "archivo": "10.webp",
+     "emoji": "🙏",
+     "sha256": "2ce6d9e0f1527c61189d230cad4f59c245a432170e3469c3c405bbb59d706ccb"
+    },
+    {
+     "archivo": "11.webp",
+     "emoji": "🎉",
+     "sha256": "a1012013a7b7ef11469f477be148dcf937767ee13e6493feee29644a4a8cd853"
+    },
+    {
+     "archivo": "12.webp",
+     "emoji": "😘",
+     "sha256": "0795b29a2629aa52d0b4e6b86b2efa89c3be92004e0795189017524788ceb5d7"
+    },
+    {
+     "archivo": "13.webp",
+     "emoji": "🧣",
+     "sha256": "1a4b6ad353b2c7e638756f13d3359bd31973592c9f2d42615b984906b896d422"
+    },
+    {
+     "archivo": "14.webp",
+     "emoji": "😊",
+     "sha256": "bc08739686e139be1f55f72887da2aa0371d3d2d3982ea91800c743cd454829e"
+    },
+    {
+     "archivo": "15.webp",
+     "emoji": "🎨",
+     "sha256": "8b5c0df9333b3a250f15de10c5e2d6685b5116d93392f8a11b85e6fb1a7e615d"
+    },
+    {
+     "archivo": "16.webp",
+     "emoji": "🦴",
+     "sha256": "8a36c8fdf3181bd7f6cfe649a2039df326ebb425d0f45f628e65ecdbc72938e9"
+    },
+    {
+     "archivo": "17.webp",
+     "emoji": "🌧️",
+     "sha256": "fbf412ad9b0a82361dbf7fc25775806436cdd655b3a5f95db5e49f848c2c9d16"
+    },
+    {
+     "archivo": "18.webp",
+     "emoji": "🧶",
+     "sha256": "b7b19cb64ac1d724ae6e27784aaacf2454ae8b74f98a2119cbd7895d4e120cd5"
+    },
+    {
+     "archivo": "19.webp",
+     "emoji": "🌼",
+     "sha256": "55e29997c30157fa19a8a93affbce769867b56369b250b450e94fe4d329a2ad0"
+    },
+    {
+     "archivo": "20.webp",
+     "emoji": "🎒",
+     "sha256": "1280b980a0998ec6e8461ae14eb6ebe221004da59811f041a35a99c706f2fd32"
+    },
+    {
+     "archivo": "21.webp",
+     "emoji": "🤣",
+     "sha256": "b333b40c0c8eccc3cb1d95660bb9703364bb1239d7585577cd0eaf1877e60765"
+    },
+    {
+     "archivo": "22.webp",
+     "emoji": "🥶",
+     "sha256": "b030ede50eac7f74849a55aa3ab5ff9b5a284a2dc307d793df90e40e3db42ae7"
+    },
+    {
+     "archivo": "23.webp",
+     "emoji": "🙇",
+     "sha256": "6b3fada53338deb5882c14b2daf3890e1d5788286f8577b255a68f1136f98199"
+    },
+    {
+     "archivo": "24.webp",
+     "emoji": "🥰",
+     "sha256": "8d15df2a1523f2ca7bf9cb34a752d1686bf091a527a1c39a9c994e4c2a0d1940"
+    },
+    {
+     "archivo": "25.webp",
+     "emoji": "❄️",
+     "sha256": "d0542f18d243d7f2d1cad133206af07c093a5b77cebd351e3b1f51114420b97f"
+    },
+    {
+     "archivo": "26.webp",
+     "emoji": "😉",
+     "sha256": "73545cd3207bb000a13ebf23bc946ebea526a0f1cef5756f834b25742810827e"
+    },
+    {
+     "archivo": "27.webp",
+     "emoji": "👋",
+     "sha256": "3de792a210f4debc337268c56c3d8fd163c2c18e91d18f8f4cd278ec9ca6342b"
+    },
+    {
+     "archivo": "28.webp",
+     "emoji": "😴",
+     "sha256": "5a591050c358861641653d0c6bd13c5616c0ad0e1de5fd352bfb46ac59a1ed94"
+    },
+    {
+     "archivo": "29.webp",
+     "emoji": "🧺",
+     "sha256": "f3af0e2d58c8061497241e07934180bd36b0c417cdd9e1a95f764e5d7c5641ee"
+    },
+    {
+     "archivo": "30.webp",
+     "emoji": "🎂",
+     "sha256": "d7370da06ff9a62dc85c1df24cda8a31d113b17fa9cdc22fb589c2e73b22bdbb"
+    }
+   ]
+  },
+  {
+   "id": "teckel-fuego",
+   "nombre": "Teckel Fuego",
+   "nombre_en": "Red Dachshund",
+   "desde": "2026-12-26",
+   "hasta": "",
+   "animado": false,
+   "stickers": [
+    {
+     "archivo": "01.webp",
+     "emoji": "👋",
+     "sha256": "96c1348e6676b66210c006438996dc1f46a7f9ad21e8f635c17bba3cf3e05b9d"
+    },
+    {
+     "archivo": "02.webp",
+     "emoji": "⚔️",
+     "sha256": "077207ce6534fc08cecaac138866ecff2176a4d5e885d6e9817587619e68993c"
+    },
+    {
+     "archivo": "03.webp",
+     "emoji": "❤️",
+     "sha256": "cfc6c467084e74c332b9b36dc2ce9d6a0c704a85ad54356677b858c580949341"
+    },
+    {
+     "archivo": "04.webp",
+     "emoji": "😂",
+     "sha256": "4c276c35c062bef5ca105873b5bd3b46fa09bb0a13fcb0f12ac662986b34d7c8"
+    },
+    {
+     "archivo": "05.webp",
+     "emoji": "😢",
+     "sha256": "bbefbb4fce6d1c8fa4cfc88004e1b19304994f840e5e3a6acc08408dbd98e3c9"
+    },
+    {
+     "archivo": "06.webp",
+     "emoji": "😡",
+     "sha256": "2712bc1f0c4faf2c363c9de9f752f1db8833b52170d930c36b4893eb1545382c"
+    },
+    {
+     "archivo": "07.webp",
+     "emoji": "😮",
+     "sha256": "5f5958874140890348a61915765cbe000d835d84d0ab9f62908fddc62f754ccf"
+    },
+    {
+     "archivo": "08.webp",
+     "emoji": "😴",
+     "sha256": "642475396203c188002edb5ce30148b4578a44d87e718d58bc63fc79b1ac1dcc"
+    },
+    {
+     "archivo": "09.webp",
+     "emoji": "🧙",
+     "sha256": "2f8d9f22054ccbd1798dc2ed5421851db2206b40f1f9db4a3ea0c5f622fc4287"
+    },
+    {
+     "archivo": "10.webp",
+     "emoji": "🐌",
+     "sha256": "ec9ca4c77bfdf2d6f5c994981f79251a85e7d525ce20e260adbbc1e1a4af86b9"
+    },
+    {
+     "archivo": "11.webp",
+     "emoji": "🥞",
+     "sha256": "5cf9a68f61892581b28d6af37f610f69641df179ee32b3777c2b147edd3e781e"
+    },
+    {
+     "archivo": "12.webp",
+     "emoji": "👑",
+     "sha256": "9cf76a8a0a4ce7f0b171690582f05c3199897db55f9d0a87f4dc3cf83d665a6b"
+    },
+    {
+     "archivo": "13.webp",
+     "emoji": "😘",
+     "sha256": "f8263ef799466156ffee00d55a923a540494d77628c92afb6cea4c92708c26db"
+    },
+    {
+     "archivo": "14.webp",
+     "emoji": "🤔",
+     "sha256": "5092ffd07419b932e69159b43379007ad210a4d70c3c7969370967dd6ce753c7"
+    },
+    {
+     "archivo": "15.webp",
+     "emoji": "😊",
+     "sha256": "92358347bf5275651498963ba67970a113e4beccf78387783743eaccce705696"
+    },
+    {
+     "archivo": "16.webp",
+     "emoji": "😉",
+     "sha256": "668faf92ce92eaac36bbb7649ace96835c0cb76f125383a592bc5d8def07961b"
+    },
+    {
+     "archivo": "17.webp",
+     "emoji": "🙇",
+     "sha256": "b50641282e6a25e71d77432c9384815f7cc8496d466dc587e2f0c1dca1716d21"
+    },
+    {
+     "archivo": "18.webp",
+     "emoji": "🎉",
+     "sha256": "b4e56a7cb9a4c48d8bbcf78ec0c2253b9b08e056147e8f2f718bfb37f0a5373d"
+    },
+    {
+     "archivo": "19.webp",
+     "emoji": "😨",
+     "sha256": "54c9835748d810cef3c6509827685ff40f65503a1b16a91f10a50a369ddab21a"
+    },
+    {
+     "archivo": "20.webp",
+     "emoji": "🦸",
+     "sha256": "4567d1e2fe7936b0fff3595f8d675421b9abb735e5a35d54f52967e46a2b7ba3"
+    },
+    {
+     "archivo": "21.webp",
+     "emoji": "👻",
+     "sha256": "339ceff508ef6b0bf4ecea9ffa0987c8a19b0af3c844f6643e011c5bbe13a809"
+    },
+    {
+     "archivo": "22.webp",
+     "emoji": "🧪",
+     "sha256": "29feee68d62fe0a136a62018df31605c56504fb23970f359047ef80745ea8363"
+    },
+    {
+     "archivo": "23.webp",
+     "emoji": "🎶",
+     "sha256": "ae757c47cda3126695127e42722588b48eaca7b1b277d090ad8cb3c4ac69f5a5"
+    },
+    {
+     "archivo": "24.webp",
+     "emoji": "😩",
+     "sha256": "41c35737c9387267e2381eae501b331adee26f1fd09c2f96c5392828a6697a0b"
+    },
+    {
+     "archivo": "25.webp",
+     "emoji": "🎂",
+     "sha256": "7314361a9364102e9e7e643a44942ff2f3e86660c9bbe3ce6696fc037b3d8e63"
+    },
+    {
+     "archivo": "26.webp",
+     "emoji": "☕",
+     "sha256": "61a1421bd34598e71774bd3845e2368fb2e4f7bf0855f9c95bf7be754d087cfe"
+    },
+    {
+     "archivo": "27.webp",
+     "emoji": "🐝",
+     "sha256": "b20718d1bcfdf9aa258c6fa963622ebce52fe0dea326b907d616c96b2d50b319"
+    },
+    {
+     "archivo": "28.webp",
+     "emoji": "😍",
+     "sha256": "89fe8a368b1d909b3d337c7a1b6f975e7f733e1103b019c1693b7b7214f29f55"
+    },
+    {
+     "archivo": "29.webp",
+     "emoji": "🙄",
+     "sha256": "6287adeba40bea703855f3b3457cf43e5c8217e59682f04c7b260930f8267ce2"
+    },
+    {
+     "archivo": "30.webp",
+     "emoji": "👋",
+     "sha256": "fa0c8bfb7cdb8fed6a86a6c467c75b77e477267786d54970e787d973f98798f6"
+    }
+   ]
+  }
+ ]
+}
