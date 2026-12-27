@@ -134,6 +134,136 @@
  ],
  "colecciones": [
   {
+   "id": "teckel-splash",
+   "nombre": "Teckel Splash",
+   "nombre_en": "Splash Doxie",
+   "desde": "2026-12-26",
+   "hasta": "",
+   "animado": false,
+   "stickers": [
+    {
+     "archivo": "01.webp",
+     "emoji": "👋",
+     "sha256": "b9eb24f4bd2fa1b8bfc97ea2f5239067ea9474eaad471c1212ea9e44a029da02"
+    },
+    {
+     "archivo": "02.webp",
+     "emoji": "❤️",
+     "sha256": "593a795e953d062a07fd33792b0c6780a35e8451f35b0252899751c1aee3a854"
+    },
+    {
+     "archivo": "03.webp",
+     "emoji": "😂",
+     "sha256": "9041b1d8b1097c90f14416f123bb257c5851617efad6d2beb857fcfd25fd5bbc"
+    },
+    {
+     "archivo": "04.webp",
+     "emoji": "😢",
+     "sha256": "30e42aa116b68a391aa3962c94a0fd807d803f73242abf7577ecf1d7c3902cef"
+    },
+    {
+     "archivo": "05.webp",
+     "emoji": "😠",
+     "sha256": "be1a873ee67148d42bc8f70ae5c88f82bc447d794bacc8f060f0a1a9918c0eb9"
+    },
+    {
+     "archivo": "06.webp",
+     "emoji": "😮",
+     "sha256": "cb13186cb69d673c64c3668ba897107d87929e19231699405989ad6fca06fbe5"
+    },
+    {
+     "archivo": "07.webp",
+     "emoji": "😎",
+     "sha256": "6b06d60b9ef3b898d03c2651fc59fbd86a1e54121a4ef6622a068cb5c6b8eb34"
+    },
+    {
+     "archivo": "08.webp",
+     "emoji": "☕",
+     "sha256": "8e84d33cfcac01732fd172c3f06e423a831af3c4389ce73c62f3aa12dcbfa0fd"
+    },
+    {
+     "archivo": "09.webp",
+     "emoji": "🥱",
+     "sha256": "685053d6c25a47dfd24d49db48299193b8984cda481bbdea23155682233a09f7"
+    },
+    {
+     "archivo": "10.webp",
+     "emoji": "🎾",
+     "sha256": "d6c880460decb26ba78ba9b0b17c7bcf345c8be3904cf4876f2fc536dbb2e3d5"
+    },
+    {
+     "archivo": "11.webp",
+     "emoji": "🐶",
+     "sha256": "3cc9026111c2f3d277c045df2bca9a5e8a9597d49ed743e158cb44acfe4a6025"
+    },
+    {
+     "archivo": "12.webp",
+     "emoji": "😋",
+     "sha256": "accc99fe2400aad3b0acd86e06769b4df526cdf92c81da71dcbe4aa2a96ce214"
+    },
+    {
+     "archivo": "13.webp",
+     "emoji": "🧦",
+     "sha256": "e0a5a1252361ec295bad73b690085f4e3cf520638275c0a06f56f34090c956fc"
+    },
+    {
+     "archivo": "14.webp",
+     "emoji": "🧸",
+     "sha256": "db8d8e315e3e344597fbc7401c2c06d60f3c9dcccaecc12f7607bdff9b09e067"
+    },
+    {
+     "archivo": "15.webp",
+     "emoji": "💦",
+     "sha256": "92f17addbd4f81fcefb22d3631c2146bf74c4c275a193fc5a1cb8f1f10d526af"
+    },
+    {
+     "archivo": "16.webp",
+     "emoji": "🐾",
+     "sha256": "c6dc976a93453c258a91ff9a9dc0ff897f5719c94562f3cf3b13b1af3febd125"
+    },
+    {
+     "archivo": "17.webp",
+     "emoji": "😌",
+     "sha256": "1be7bb0606a206829785e3a2858c648b81efe18a5791e3dd33280033d2c15471"
+    },
+    {
+     "archivo": "18.webp",
+     "emoji": "🫣",
+     "sha256": "2312c860706610c3909def6b66e0374c604663d13ade20caa662400cea6b442d"
+    },
+    {
+     "archivo": "19.webp",
+     "emoji": "🤔",
+     "sha256": "ef6f736ef08f4cb4cb37a92f19cba33546e54d24092cce77686821dc05c9b932"
+    },
+    {
+     "archivo": "20.webp",
+     "emoji": "🦴",
+     "sha256": "60da05a50487f3a2e668404108e1ca02f2da7597085a83487d3820dbf87c83e8"
+    },
+    {
+     "archivo": "21.webp",
+     "emoji": "🙃",
+     "sha256": "34b91c12a46d1c35e8c0eeb7f1875837e7a24b78c5d71911cbffd9b98ce56084"
+    },
+    {
+     "archivo": "22.webp",
+     "emoji": "😴",
+     "sha256": "8b5ed242de474f1e5d9111128c25e1931d457f56c14fe11156d9188bac0f8587"
+    },
+    {
+     "archivo": "23.webp",
+     "emoji": "🏃",
+     "sha256": "b2e69fdbae625a2a890ae4777acc1d77bbe80d907a33faf4bc73090b25122961"
+    },
+    {
+     "archivo": "24.webp",
+     "emoji": "🙈",
+     "sha256": "4380da196ed711f85950f0c1d7c20d942d88d01a8a67a5bc56b7df19b3872e02"
+    }
+   ]
+  },
+  {
    "id": "teckel-metalero",
    "nombre": "Teckel Metalero",
    "nombre_en": "Metalhead Doxie",
