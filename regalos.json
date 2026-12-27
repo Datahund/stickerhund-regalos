@@ -1,11 +1,141 @@
 {
- "primero": "teckel-golondrino",
+ "primero": "teckel-prehispanico",
  "packs": [
+  {
+   "id": "teckel-prehispanico",
+   "nombre": "Teckel Prehispánico",
+   "nombre_en": "Aztec Doxie",
+   "desde": "2026-12-26",
+   "hasta": "",
+   "animado": false,
+   "stickers": [
+    {
+     "archivo": "01.webp",
+     "emoji": "🪶",
+     "sha256": "976895defd1c6567ae9d3a8da69c6432a3355ec675ca533a3d6674c7223762a9"
+    },
+    {
+     "archivo": "02.webp",
+     "emoji": "☀️",
+     "sha256": "b39422c285e5e7dd605f98107d78cf77e2652ff997b05faad4e4856b03bf7558"
+    },
+    {
+     "archivo": "03.webp",
+     "emoji": "🐆",
+     "sha256": "dc230103841bf5042860b1a131f98df9dcdc7c0171bf33596884055e68492543"
+    },
+    {
+     "archivo": "04.webp",
+     "emoji": "🌧️",
+     "sha256": "9bfe40aa49a6013483734a56674f32f172a2dd8deee9657b118e6259a4c9bf4a"
+    },
+    {
+     "archivo": "05.webp",
+     "emoji": "🐾",
+     "sha256": "7ab71decac7d409d218211c86b829b4de0fbb8e34f6094b18239ba37f1d850ce"
+    },
+    {
+     "archivo": "06.webp",
+     "emoji": "🌽",
+     "sha256": "f0de5243042936076ddf3e8ffa7417bdcdf2727149fd4770d0483da7e39079d0"
+    },
+    {
+     "archivo": "07.webp",
+     "emoji": "💦",
+     "sha256": "5335c5a39de3693cc52e4fe5a2cb69dcac9d5d975e867be0cce5adb55990d3d0"
+    },
+    {
+     "archivo": "08.webp",
+     "emoji": "🌼",
+     "sha256": "464638288017f3cf27edb12d9f5a003a7ebd3883e1e8840651e4209e2b12e47f"
+    },
+    {
+     "archivo": "09.webp",
+     "emoji": "🔥",
+     "sha256": "8031aef9c499536e0094b3bf4b9ddb90ca03e13b8fdac4ec5fe2a2e5a7001a89"
+    },
+    {
+     "archivo": "10.webp",
+     "emoji": "💨",
+     "sha256": "c28dbada146f406f0a9ac2815455c750bf32f678fbb4ffc32f5fdadfc44a9380"
+    },
+    {
+     "archivo": "11.webp",
+     "emoji": "😂",
+     "sha256": "80387d16c83396e215e0b17d0f7d0f363983eac8c1e0f032cd3fac53a0c652ea"
+    },
+    {
+     "archivo": "12.webp",
+     "emoji": "👑",
+     "sha256": "08ae51c138784b3eaa930a18b7829023b14a27c50a9b095a3ca2b03b98c4d6d1"
+    },
+    {
+     "archivo": "13.webp",
+     "emoji": "🪴",
+     "sha256": "c94fb9bb3737db0f8bd20343b231b264514831782fde9551bf1f23017eefc65a"
+    },
+    {
+     "archivo": "14.webp",
+     "emoji": "🏹",
+     "sha256": "1cbb19ce646559ba80630a6f4193a33b799598323570bc6ff89569dd204b224c"
+    },
+    {
+     "archivo": "15.webp",
+     "emoji": "😋",
+     "sha256": "ed9298f5e6d146cc6f024dbe19e592052e4ec088df7e9ff02f9ce3c278ac45db"
+    },
+    {
+     "archivo": "16.webp",
+     "emoji": "💀",
+     "sha256": "f04c3fe922110099cd3c55fb66e0fd559dbb8e3e3cae8533df8e1a301c7f3cd0"
+    },
+    {
+     "archivo": "17.webp",
+     "emoji": "🎣",
+     "sha256": "3c91055105b1327105c64d54f08058129f24409ae4b8e2ef850b115271217df9"
+    },
+    {
+     "archivo": "18.webp",
+     "emoji": "❤️‍🔥",
+     "sha256": "7a436e9dfcdde7f1ea5d1fe47ef5c5f30cbf9b699dde465e1722ffc20d6ba8c5"
+    },
+    {
+     "archivo": "19.webp",
+     "emoji": "🌿",
+     "sha256": "1e36105bc4b3017db195b0c03d31f12380317852d9327ccd144449bb93f1f7bd"
+    },
+    {
+     "archivo": "20.webp",
+     "emoji": "❄️",
+     "sha256": "e1ee13d434870eb3442fde987d9ce43f39cd70193f9e36ec8e767ee79c4bc45f"
+    },
+    {
+     "archivo": "21.webp",
+     "emoji": "🥁",
+     "sha256": "b7981d85cace60976c5e81f4f1dcd284454d4d3f911b8c1a8fbb90d133acfd30"
+    },
+    {
+     "archivo": "22.webp",
+     "emoji": "🌙",
+     "sha256": "3243f2849a84e9dea24f6b240687e378f00dcecde483b3db2da37fba463ec66f"
+    },
+    {
+     "archivo": "23.webp",
+     "emoji": "😌",
+     "sha256": "8a1c5cacd52832e304b58eb96b5d7b1e8ca1d7eea635b22553a888b029ab3a31"
+    },
+    {
+     "archivo": "24.webp",
+     "emoji": "🐊",
+     "sha256": "095da0af8cbc54a128a3655dac8ce04ed8cc14793de6daa2e3b9f75bc8e2af75"
+    }
+   ]
+  },
   {
    "id": "teckel-golondrino",
    "nombre": "Teckel Golondrino",
    "nombre_en": "Black & Tan",
-   "desde": "2026-12-26",
+   "desde": "2099-01-01",
    "hasta": "",
    "animado": false,
    "stickers": [
