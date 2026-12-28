@@ -277,11 +277,6 @@
      "sha256": "d8b4d89b6687221fd27cce7a8c2d99eedc5558e2333e079be1bd107845cbfaf9"
     },
     {
-     "archivo": "02.webp",
-     "emoji": "🎸",
-     "sha256": "fc3d826af19f3fc60c11ea6a81f6096e742f745a746f70c210cee1d3bb108036"
-    },
-    {
      "archivo": "03.webp",
      "emoji": "🎤",
      "sha256": "0cd274f7fa5250d59d5fd68459dc6c23d2c30912d660f66aeda9c53f4ec1afc0"
@@ -290,11 +285,6 @@
      "archivo": "04.webp",
      "emoji": "🥁",
      "sha256": "2d1ff2552960761c6a6a8f810dae0da7f3ce4578c61ab697927907f6a8d86de5"
-    },
-    {
-     "archivo": "05.webp",
-     "emoji": "😎",
-     "sha256": "aa6c89be0ba54872313ecf8fef779da6126a900d1ed11303127d319cd7a7cc6a"
     },
     {
      "archivo": "06.webp",
@@ -317,11 +307,6 @@
      "sha256": "80eb5ff24f0c209bf1e6443f2aa2d730311bd15eb029985848029fe48abc4f14"
     },
     {
-     "archivo": "10.webp",
-     "emoji": "😡",
-     "sha256": "3a3d242ddef531b9ce9ffcf223cdddefab3d51fa3f2154b0103229e2ad96a0a4"
-    },
-    {
      "archivo": "11.webp",
      "emoji": "😮",
      "sha256": "31a55be31cb19e4541d3a2eeb6aed266ef92ac95fb13f0157ef9fea3f761e0cc"
@@ -342,11 +327,6 @@
      "sha256": "cb32483eb3a9a57d979a1cb1fd97b3584bee97e4e658930568fe1b0ea7c24f69"
     },
     {
-     "archivo": "15.webp",
-     "emoji": "⚡",
-     "sha256": "5aac8890c2cd5501e60325d9f9b7a9620b1839933dfe58eb4fe22d08104613ae"
-    },
-    {
      "archivo": "16.webp",
      "emoji": "👍",
      "sha256": "621c66eff32be06c7dadd6f93e3216d40056aebcb9638db07bf5b75a305fc99b"
@@ -365,11 +345,6 @@
      "archivo": "19.webp",
      "emoji": "🎹",
      "sha256": "a7396cc0d49afcf907947ee981a83dd94930062f8678d365ba3b0c1a36135547"
-    },
-    {
-     "archivo": "20.webp",
-     "emoji": "🏃",
-     "sha256": "18e34fb08f88389ee9d891404481d2873e6b26c869e2e5bdad6196bb3fd791ed"
     },
     {
      "archivo": "21.webp",
@@ -415,11 +390,6 @@
      "archivo": "29.webp",
      "emoji": "😐",
      "sha256": "796802b185c5d3d715c749a4d75c9523edfdf3f6ce17986c2c0f0e388f3ab203"
-    },
-    {
-     "archivo": "30.webp",
-     "emoji": "👋",
-     "sha256": "da4a35beeb520dde605ad9ebe6bc2a956b01a32664b6084d3f7390319d1f84e7"
     }
    ]
   },
